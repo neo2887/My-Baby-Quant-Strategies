@@ -5,14 +5,18 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "akquant>=0.3.13",
     "akshare>=1.18.64",
     "ipykernel>=7.3.0",
     "jupyter>=1.1.1",
     "matplotlib>=3.11.1",
     "numpy>=2.4.6",
     "pandas>=3.0.3",
+    "python-dotenv>=1.2.2",
     "scikit-learn>=1.9.0",
     "scipy>=1.17.1",
     "seaborn>=0.13.2",
+    "tqdm>=4.69.0",
+    "tushare>=1.4.29",
     "yfinance>=1.5.1",
 ]
